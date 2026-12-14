@@ -225,8 +225,8 @@ library modules.
 
 It demonstrates how Python fundamentals can be combined to develop an
 interactive application with local data storage and password generation
-capabilities.
-
+capabilities
+...
 ------------------------------------------------------------------------
 
 **Author:** Nikita Soni\
